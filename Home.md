@@ -35,3 +35,36 @@
 git clone [https://github.com/Sfiralium/Sfiral-Gyro.git](https://github.com/Sfiralium/Sfiral-Gyro.git)
 cd Sfiral-Gyro
 pip install -r requirements.txt
+
+```
+
+### 2. Запуск Симуляции Гироскопа
+
+```bash
+streamlit run app_gyro.py
+
+```
+
+*Откроется панель приборов с графиками интерференции.*
+
+### 3. Запуск Теста Полетного Контроллера
+
+```bash
+streamlit run flight_controller.py
+
+```
+
+*Запустится симуляция дрона в аэродинамической трубе. Вы увидите сравнение "Обычного Гироскопа" (Red) и "Sfiral" (Blue).*
+
+---
+
+### 📊 Результаты тестов (Benchmark Q1 2026)
+
+* **Стабильность при вибрации:** В 5-7 раз выше аналогов.
+* **Задержка реакции (Latency):** < 2 мс (подавление резонанса).
+* **Лицензия:** CC BY-NC 4.0 (Non-Commercial).
+
+---
+
+*© 2026 Sfiralium Lab. Designed by O.S. Basargin.*
+
